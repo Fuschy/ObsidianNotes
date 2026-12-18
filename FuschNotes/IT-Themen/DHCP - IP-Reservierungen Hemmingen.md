@@ -43,7 +43,7 @@
 | 80-89           | Für Smartphones/Tablets                                                                                          |
 | 192.168.178.80  | <span style="background:#fff88f">Pixel 10 Pro</span>                                                             |
 | 192.168.178.81  | <span style="background:#fff88f">Pixel 9a (Sandra)</span>                                                        |
-| 192.168.178.82  | <span style="background:#fff88f">Pixel Watch</span>                                                              |
+| 192.168.178.82  | <span style="background:#fff88f">Pixel Watch 5</span>                                                            |
 | 192.168.178.83  | <span style="background:#fff88f">Pixel 6 Pro</span>                                                              |
 | 192.168.178.84  | <span style="background:#fff88f">Samsung Galaxy Tab S9</span>                                                    |
 | 192.168.178.85  | <span style="background:#fff88f">Kindle Paperwhite Sandra</span>                                                 |
@@ -74,6 +74,10 @@
 | 192.168.178.125 | <span style="background:#fff88f">Meross Steckdose Hobbyraum NAS</span>                                           |
 | 192.168.178.126 | Govee Ventilator Wohnzimmer                                                                                      |
 | 192.168.178.127 | <span style="background:#fff88f">Govee Ventilator Hobbyraum</span>                                               |
+| 192.168.178.128 | Bosch Backofen                                                                                                   |
+| 192.168.178.129 | Bosch Herd                                                                                                       |
+| 192.168.178.130 | Bosch Spülmaschine                                                                                               |
+| 192.168.178.131 | Samsung Trockner                                                                                                 |
 |                 |                                                                                                                  |
 | 150-159         | DHCP Leases                                                                                                      |
 |                 |                                                                                                                  |
@@ -82,5 +86,6 @@
 | 190-199         | Für Arbeitsgeräte                                                                                                |
 | 192.168.178.190 | Helu NB Thinkpad HEMN25044A                                                                                      |
 | 192.168.178.191 | Helu iPhone 16e                                                                                                  |
+| 192.168.178.192 | Helu Macbook                                                                                                     |
 |                 |                                                                                                                  |
 | 200-254         | Für VPN Geräte                                                                                                   |
